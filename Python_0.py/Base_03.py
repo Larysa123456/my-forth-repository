@@ -94,5 +94,14 @@
 # print(2.5e3)
 # print(5e-2)
 
-print(1 / 3 * 3)
-print(0.1 * 3)
+# print(1 / 3 * 3)
+# print(0.1 * 3)
+
+# price = 2400
+# discount = 25
+# print("Ціна зі знижкою:", price - price * discount / 100)
+
+day_1 = 12
+day_2 = 15
+day_3 = 9
+print((day_1 + day_2 + day_3) / 3)

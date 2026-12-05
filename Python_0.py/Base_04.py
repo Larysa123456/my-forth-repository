@@ -57,4 +57,44 @@
 # title = "Мій Звіт За Листопад"
 # print(title.lower().replace(" ", "_") + ".txt")
 
-print("ха-ха-ха-ха".replace("ха", "хі", 2))
+# print("ха-ха-ха-ха".replace("ха", "хі", 2))
+
+# print("молоко".count("о"))
+
+# file = "report.docx"
+# print(file.endswith(".docx"))
+# print(file.startswith("rep"))
+
+# print("Я люблю Python".find("Python"))
+
+# phrase = "Ми хочемо миру"
+# print("мир" in phrase)
+# print("Мир" in phrase)
+
+# email = input("Email: ")
+# at = email.find("@")
+# print("Логін:", email[:at])
+# print("Домен:", email[at + 1:])
+
+# year = input("Рік: ")
+# print("Лише цифри:", year.isdigit())
+# print("Символів:", len(year))
+
+# print("червоний,жовтий,зелений".split(","))
+
+# print(len("Мама мила раму дуже довго".split()))
+
+# print(len("Мама мила раму дуже довго".split()))
+
+# print(" | ".join(["Python", "JavaScript", "Go"]))
+
+# surname, name, patronymic = "Шевченко Тарас Григорович".split()
+# print(name, surname)
+
+# date = input("Дата: ")
+# print(".".join(date.split("-")))
+
+a, b, c = input("Оцінки: ").split()
+total = int(a) + int(b) + int(c)
+print("Сума:", total)
+print("Середнє:", round(total / 3, 1))

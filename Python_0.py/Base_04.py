@@ -94,7 +94,26 @@
 # date = input("Дата: ")
 # print(".".join(date.split("-")))
 
-a, b, c = input("Оцінки: ").split()
-total = int(a) + int(b) + int(c)
-print("Сума:", total)
-print("Середнє:", round(total / 3, 1))
+# a, b, c = input("Оцінки: ").split()
+# total = int(a) + int(b) + int(c)
+# print("Сума:", total)
+# print("Середнє:", round(total / 3, 1))
+
+# product = "Ноутбук"
+# price = 24999
+# print(f"{product} коштує {price} грн")
+
+# print(f"{2 / 3:.2f}")
+
+# print(f"{1500000:,} грн")
+
+# print(f"{'Python':-^20}")
+
+# name = input("Ім'я: ")
+# score = float(input("Бал: "))
+# print(f"Студент: {name} | Бал: {score:.2f}")
+
+# print(f"{'Кава':<12}{65:>8.2f}")
+# print(f"{'Круасан':<12}{48.5:>8.2f}")
+
+print("ля-" * 3)

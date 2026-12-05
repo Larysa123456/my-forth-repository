@@ -116,4 +116,63 @@
 # print(f"{'Кава':<12}{65:>8.2f}")
 # print(f"{'Круасан':<12}{48.5:>8.2f}")
 
-print("ля-" * 3)
+# print("ля-" * 3)
+
+# print(len("Харків — місто студентів"))
+
+# word = "Батьківщина"
+# print(word.upper())
+# print(word[:7])
+
+# print("Я вивчаю Java".replace("Java", "Python"))
+
+# surname, name, patronymic = input("ПІБ: ").split()
+# print(f"{surname} {name[0]}. {patronymic[0]}.")
+
+# card = "4149 6090 1234 5678"
+# print("**** " * 3 + card[-4:])
+
+# phone = "+38 (067) 555-12-34"
+# digits = phone.replace("+", "").replace(" ", "").replace("(", "").replace(")", "").replace("-", "")
+# print(digits)
+
+# year, month, day = "2026-11-12".split("-")
+# print(f"{day}.{month}.{year}")
+
+# text = "Я люблю програмувати на Python"
+# print("Слів:", len(text.split()))
+# print("Символів без пробілів:", len(text.replace(" ", "")))
+
+# total = float(input("Сума покупки: "))
+# discount = total * 0.15
+# print(f"Знижка: {discount:,.2f} грн")
+# print(f"До сплати: {total - discount:,.2f} грн")
+
+# filename = "Звіт_Листопад.PDF"
+# print(filename.lower().endswith(".pdf"))
+# print(filename[:filename.find(".")])
+
+# name = input("Ім'я: ")
+# surname = input("Прізвище: ")
+# year = input("Рік народження: ")
+# login = name[0].lower() + surname.lower() + year[-2:]
+# print(f"Логін: {login}")
+# print(f"Email: {login}@school.ua")
+
+# sum1 = 28.5 * 2
+# sum2 = 189.9 * 1
+# sum3 = 42 * 3
+# total = sum1 + sum2 + sum3
+# print(f"{'Товар':<10}{'К-сть':>6}{'Сума':>10}")
+# print(f"{'Хліб':<10}{2:>6}{sum1:>10.2f}")
+# print(f"{'Сир':<10}{1:>6}{sum2:>10.2f}")
+# print(f"{'Яблука':<10}{3:>6}{sum3:>10.2f}")
+# print("-" * 26)
+# print(f"{'Разом':<16}{total:>10.2f}")
+
+# phrase = input("Фраза: ")
+# print(phrase[::-1].upper().replace(" ", "_"))
+
+record = "Оля Коваленко;20;Київ;87.456"
+name, age, city, score = record.split(";")
+print(f"{name} ({age} р., {city}) — бал {float(score):.1f}")

@@ -40,5 +40,21 @@
 # word = word[:1] + "і" + word[3:]
 # print(word)
 
-date = "12.11.2026"
-print(date[6:] + "-" + date[3:5] + "-" + date[:2])
+# date = "12.11.2026"
+# print(date[6:] + "-" + date[3:5] + "-" + date[:2])
+
+# print("київ".upper())
+
+# text = "  hello world  "
+# print(text.strip().title())
+
+# today = "Сьогодні дощ, завтра дощ"
+# print(today.replace("дощ", "сонце"))
+
+# city = input("Місто: ")
+# print("Місто: " + city.strip().capitalize())
+
+# title = "Мій Звіт За Листопад"
+# print(title.lower().replace(" ", "_") + ".txt")
+
+print("ха-ха-ха-ха".replace("ха", "хі", 2))

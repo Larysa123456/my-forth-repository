@@ -100,16 +100,53 @@
 # else:
 #     print("Такого місяця немає")
 
-month = int(input("Місяць: "))
-if month <= 2:
-    print("Зима")
-elif month <= 5:
-    print("Весна")
-elif month <= 8:
-    print("Літо")
-elif month <= 11:
-    print("Осінь")
-elif month == 12:
-    print("Зима")
+# month = int(input("Місяць: "))
+# if month <= 2:
+#     print("Зима")
+# elif month <= 5:
+#     print("Весна")
+# elif month <= 8:
+#     print("Літо")
+# elif month <= 11:
+#     print("Осінь")
+# elif month == 12:
+#     print("Зима")
+# else:
+#     print("Такого місяця немає")
+
+# temp = 24
+# is_sunny = True
+# if temp > 20 and is_sunny:
+#     print("Йдемо на пляж!")
+# else:
+#     print("Залишаємось удома")
+
+# age = int(input("Вік: "))
+# if age < 7 or age >= 65:
+#     print("Безкоштовно")
+# else:
+# #     print("15 грн")
+
+# n = int(input("Число: "))
+# if 1 <= n <= 100:
+#     print("У діапазоні")
+# else:
+#     print("Поза діапазоном")
+
+# print(not True)
+# print(not (5 > 3))
+# print(not "".isdigit())
+
+# login = input("Логін: ")
+# password = input("Пароль: ")
+# if login == "admin" and password == "1234":
+#     print("Вітаю, адміністраторе!")
+# else:
+#     print("Доступ заборонено")
+
+age = int(input("Вік: "))
+with_adult = input("Є дорослий поруч? ") == "так"
+if age >= 16 or with_adult:
+    print("Можна")
 else:
-    print("Такого місяця немає")
+    print("Не можна")

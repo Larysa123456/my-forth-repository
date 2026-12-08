@@ -41,14 +41,25 @@
 # A().hello()
 # B().hello()
 
-class WrongAge(Exception):
-    pass
-def check_age(age):
-    if not 0 <= age <= 120:
-        raise WrongAge(f"Неможливий вік: {age}")
-    print("Вік", age, "— ок")
-for age in [25, -3, 200]:
-    try:
-        check_age(age)
-    except WrongAge as e:
-        print("Помилка:", e)
+# class WrongAge(Exception):
+#     pass
+# def check_age(age):
+#     if not 0 <= age <= 120:
+#         raise WrongAge(f"Неможливий вік: {age}")
+#     print("Вік", age, "— ок")
+# for age in [25, -3, 200]:
+#     try:
+#         check_age(age)
+#     except WrongAge as e:
+#         print("Помилка:", e)
+
+class Animal:
+    def __init__(self, name):
+        self.name = name
+    def speak(self):
+        print(f"{self.name} видає звук")
+class Bird(Animal):
+    def speak(self):
+        print(f"{self.name}: Цвірінь!")
+Animal("Їжак").speak()
+Bird("Кеша").speak()

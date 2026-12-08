@@ -101,7 +101,25 @@
 # discount = 25
 # print("Ціна зі знижкою:", price - price * discount / 100)
 
-day_1 = 12
-day_2 = 15
-day_3 = 9
-print((day_1 + day_2 + day_3) / 3)
+# day_1 = 12
+# day_2 = 15
+# day_3 = 9
+# print((day_1 + day_2 + day_3) / 3)
+
+# fahrenheit = 98.6
+# celsius = (fahrenheit - 32) * 5 / 9
+# print(round(celsius, 1))
+
+# length = float(input("Довжина: "))
+# width = float(input("Ширина: "))
+# print("Площа:", length * width)
+# print("Периметр:", 2 * (length + width))
+
+# minutes = int(input("Тривалість, хв: "))
+# print(minutes // 60, "год", minutes % 60, "хв")
+
+VAT = 20
+price_with_vat = 1200
+price = price_with_vat / (1 + VAT / 100)
+print("Без ПДВ:", price)
+print("ПДВ:", price_with_vat - price)

@@ -1,0 +1,54 @@
+# class Person:
+#     def __init__(self, name):
+#         self.name = name
+#     def greet(self):
+#         print(f"Привіт, я {self.name}")
+# class Student(Person):
+#     def study(self, subject):
+#         print(f"{self.name} вчить {subject}")
+# olia = Student("Оля")
+# olia.greet()
+# olia.study("математику")
+
+# class Device:
+#     def __init__(self, name):
+#         self.name = name
+
+#     def turn_on(self):
+#         print(f"{self.name}: увімкнено")
+
+# class Phone(Device):
+#     def call(self, number):
+#         print(f"{self.name}: дзвоню на {number}")
+
+# class Laptop(Device):
+#     def code(self):
+#         print(f"{self.name}: пишу код на Python")
+
+# phone = Phone("Телефон")
+# laptop = Laptop("Ноутбук")
+# phone.turn_on()
+# phone.call("0501234567")
+# laptop.turn_on()
+# laptop.code()
+
+# class A:
+#     sound = "а-а"
+#     def hello(self):
+#         print("Привіт від A:", self.sound)
+# class B(A):
+#     sound = "бе-бе"
+# A().hello()
+# B().hello()
+
+class WrongAge(Exception):
+    pass
+def check_age(age):
+    if not 0 <= age <= 120:
+        raise WrongAge(f"Неможливий вік: {age}")
+    print("Вік", age, "— ок")
+for age in [25, -3, 200]:
+    try:
+        check_age(age)
+    except WrongAge as e:
+        print("Помилка:", e)

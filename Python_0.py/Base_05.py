@@ -272,13 +272,163 @@
 #     case _:
 #         print("Невідома операція")
 
-lang = input("Мова: ")
-match lang:
-    case "uk":
-        print("Привіт!")
-    case "en":
-        print("Hello!")
-    case "pl":
-        print("Cześć!")
-    case _:
-        print("?")
+# lang = input("Мова: ")
+# match lang:
+#     case "uk":
+#         print("Привіт!")
+#     case "en":
+#         print("Hello!")
+#     case "pl":
+#         print("Cześć!")
+#     case _:
+#         print("?")
+
+# n = int(input("Число: "))
+# if n % 2 == 0:
+#     print("Парне")
+# else:
+#     print("Непарне")
+
+# a = int(input("a = "))
+# b = int(input("b = "))
+# if a > b:
+#     print("Більше:", a)
+# elif b > a:
+#     print("Більше:", b)
+# else:
+#     print("Числа рівні")
+
+# n = int(input("Число: "))
+# if n % 3 == 0 and n % 5 == 0:
+#     print("Ділиться і на 3, і на 5")
+# else:
+#     print("Не ділиться на обидва")
+
+# password = input("Пароль: ")
+# if len(password) >= 8:
+#     print("Довжина підходить")
+# else:
+#     print("Закороткий пароль")
+
+# word = input("Слово: ")
+# if word.lower() == word.lower()[::-1]:
+#     print(word, "— паліндром")
+# else:
+#     print(word, "— не паліндром")
+
+
+# weight = float(input("Вага (кг): "))
+# height = float(input("Зріст (м): "))
+# bmi = weight / height ** 2
+# if bmi < 18.5:
+#     category = "недостатня вага"
+# elif bmi < 25:
+#     category = "норма"
+# elif bmi < 30:
+#     category = "надлишкова вага"
+# else:
+#     category = "ожиріння"
+# print(f"ІМТ: {bmi:.2f} — {category}")
+
+# age = int(input("Вік: "))
+# day = input("День: ").lower()
+# if age < 6:
+#     price = 0
+# elif age < 18:
+#     price = 80
+# elif age >= 65:
+#     price = 70
+# else:
+#     price = 150
+# if day == "середа":
+#     price = price * 0.8
+# print(f"До сплати: {price:.0f} грн")
+
+# scale = input("Шкала (C/F): ").upper()
+# value = float(input("Значення: "))
+# if scale == "C":
+#     print(f"{value * 9 / 5 + 32:.1f} °F")
+# elif scale == "F":
+#     print(f"{(value - 32) * 5 / 9:.1f} °C")
+# else:
+#     print("Невідома шкала")
+
+# email = input("Email: ")
+# at = email.find("@")
+# if email.count("@") == 1 and at > 0 and "." in email[at + 1:]:
+#     print("Email коректний")
+# else:
+#     print("Email некоректний")
+
+# grade = int(input("Оцінка: "))
+# if not 1 <= grade <= 12:
+#     print("Такої оцінки немає")
+# elif grade <= 3:
+#     print("Початковий рівень")
+# elif grade <= 6:
+#     print("Середній рівень")
+# elif grade <= 9:
+#     print("Достатній рівень")
+# else:
+#     print("Високий рівень")
+
+# a = float(input("a = "))
+# b = float(input("b = "))
+# c = float(input("c = "))
+# if a < b + c and b < a + c and c < a + b:
+#     if a == b == c:
+#         kind = "рівносторонній"
+#     elif a == b or b == c or a == c:
+#         kind = "рівнобедрений"
+#     else:
+#         kind = "різносторонній"
+#     print("Трикутник", kind)
+# else:
+#     print("Трикутник не існує")
+
+# import math
+# a = float(input("a = "))
+# b = float(input("b = "))
+# c = float(input("c = "))
+# d = b ** 2 - 4 * a * c
+# print("D =", d)
+# if d > 0:
+#     x1 = (-b + math.sqrt(d)) / (2 * a)
+#     x2 = (-b - math.sqrt(d)) / (2 * a)
+#     print(f"x1 = {x1}, x2 = {x2}")
+# elif d == 0:
+#     print("x =", -b / (2 * a))
+# else:
+#     print("Коренів немає")
+
+# balance = 5000
+# text = input("Сума: ")
+# if not text.isdigit():
+#     print("Введи число")
+# else:
+#     amount = int(text)
+#     if amount == 0:
+#         print("Сума має бути більшою за нуль")
+#     elif amount % 100 != 0:
+#         print("Сума має бути кратна 100")
+#     elif amount > balance:
+#         print("Недостатньо коштів")
+#     else:
+#         balance -= amount
+#         print(f"Видано {amount} грн, залишок {balance} грн")
+
+import random
+random.seed(7)
+computer = random.choice(["камінь", "ножиці", "папір"])
+player = input("Твій вибір: ").lower()
+print("Комп'ютер:", computer)
+if player == computer:
+    print("Нічия")
+elif (
+    (player == "камінь" and computer == "ножиці")
+    or (player == "ножиці" and computer == "папір")
+    or (player == "папір" and computer == "камінь")
+):
+    print("Ти переміг!")
+else:
+    print("Переміг комп'ютер")

@@ -118,8 +118,68 @@
 # minutes = int(input("Тривалість, хв: "))
 # print(minutes // 60, "год", minutes % 60, "хв")
 
-VAT = 20
-price_with_vat = 1200
-price = price_with_vat / (1 + VAT / 100)
-print("Без ПДВ:", price)
-print("ПДВ:", price_with_vat - price)
+# VAT = 20
+# price_with_vat = 1200
+# price = price_with_vat / (1 + VAT / 100)
+# print("Без ПДВ:", price)
+# print("ПДВ:", price_with_vat - price)
+
+# TIP_PERCENT = 10
+# bill = float(input("Сума чеку: "))
+# tip = bill * TIP_PERCENT / 100
+# print("Чайові:", tip)
+# print("Разом:", bill + tip)
+
+# minutes = int(input("Хвилин: "))
+# print(minutes // 60, "год", minutes % 60, "хв")
+
+# kmh = int(input("Швидкість, км/год: "))
+# print("У м/с:", kmh * 1000 / 3600)
+
+# import math
+
+# cans = 125
+# per_box = 12
+# print("Коробок:", math.ceil(cans / per_box))
+
+# g1 = int(input("Оцінка 1: "))
+# g2 = int(input("Оцінка 2: "))
+# g3 = int(input("Оцінка 3: "))
+# print("Середнє:", round((g1 + g2 + g3) / 3, 1))
+
+# import random
+# random.seed(5)
+# a = random.randint(1, 6)
+# b = random.randint(1, 6)
+# print("Кубики:", a, b)
+# print("Сума:", a + b)
+# print("Більше:", max(a, b))
+
+# import math
+# price = 15999
+# months = 6
+# monthly = math.ceil(price / months)
+# print("Щомісяця:", monthly, "грн")
+# print("Переплата:", monthly * months - price, "грн")
+
+# amount = 1870
+# print("500:", amount // 500)
+# amount %= 500
+# print("200:", amount // 200)
+# amount %= 200
+# print("100:", amount // 100)
+# amount %= 100
+# print("50:", amount // 50)
+# amount %= 50
+# print("20:", amount // 20)
+
+# n = int(input("Тризначне число: "))
+# hundreds = n // 100
+# tens = n // 10 % 10
+# units = n % 10
+# print("Сума цифр:", hundreds + tens + units)
+
+weight = float(input("Вага, кг: "))
+height = float(input("Зріст, м: "))
+bmi = weight / height ** 2
+print("ІМТ:", round(bmi, 1))

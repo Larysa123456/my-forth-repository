@@ -224,10 +224,61 @@
 # else:
 #     print("Не знаю такого фрукта")
 
-letter = input("Літера: ")
-if len(letter) != 1 or not letter.isalpha():
-    print("Потрібна одна літера")
-elif letter.lower() in "аеиіоуяюєї":
-    print(letter, "— голосна")
-else:
-    print(letter, "— приголосна")
+# letter = input("Літера: ")
+# if len(letter) != 1 or not letter.isalpha():
+#     print("Потрібна одна літера")
+# elif letter.lower() in "аеиіоуяюєї":
+#     print(letter, "— голосна")
+# else:
+#     print(letter, "— приголосна")
+
+# n = -8
+# sign = "від'ємне" if n < 0 else "невід'ємне"
+# print(sign)
+
+# points = 3
+# word = "бал" if points == 1 else "бали"
+# print(points, word)
+
+# stars = int(input("Зірок: "))
+# match stars:
+#     case 5:
+#         print("Чудово")
+#     case 4:
+#         print("Добре")
+#     case 3:
+#         print("Нормально")
+#     case 1 | 2:
+#         print("Погано")
+#     case _:
+#         print("Невірна оцінка")
+
+
+# a = float(input("Перше число: "))
+# op = input("Операція: ")
+# b = float(input("Друге число: "))
+# match op:
+#     case "+":
+#         print(a + b)
+#     case "-":
+#         print(a - b)
+#     case "*":
+#         print(a * b)
+#     case "/":
+#         if b == 0:
+#             print("На нуль ділити не можна")
+#         else:
+#             print(a / b)
+#     case _:
+#         print("Невідома операція")
+
+lang = input("Мова: ")
+match lang:
+    case "uk":
+        print("Привіт!")
+    case "en":
+        print("Hello!")
+    case "pl":
+        print("Cześć!")
+    case _:
+        print("?")

@@ -144,9 +144,90 @@
 # else:
 #     print("Доступ заборонено")
 
-age = int(input("Вік: "))
-with_adult = input("Є дорослий поруч? ") == "так"
-if age >= 16 or with_adult:
-    print("Можна")
+# age = int(input("Вік: "))
+# with_adult = input("Є дорослий поруч? ") == "так"
+# if age >= 16 or with_adult:
+#     print("Можна")
+# else:
+#     print("Не можна")
+
+# is_weekend = True
+# weather = "дощ"
+# if is_weekend:
+#     if weather == "сонце":
+#         print("Парк")
+#     else:
+#         print("Кіно")
+# else:
+#     print("Робота")
+
+# login = input("Логін: ")
+# if login == "olia":
+#     password = input("Пароль: ")
+#     if password == "secret":
+#         print("Вітаю, Оля!")
+#     else:
+#         print("Невірний пароль")
+# else:
+#     print("Користувача не знайдено")
+
+# text = input("Введи число: ")
+# if text.isdigit():
+#     if int(text) % 2 == 0:
+#         print("Парне")
+#     else:
+#         print("Непарне")
+# else:
+#     print("Це не число")
+
+# temp = 12
+# is_raining = False
+# if temp > 0 and not is_raining:
+#     print("Їдемо на велосипеді")
+
+# a = int(input("Перше: "))
+# b = int(input("Друге: "))
+# if a != b:
+#     if a < b:
+#         print("Менше:", a)
+#     else:
+#         print("Менше:", b)
+# else:
+#     print("Числа рівні")
+
+# comment = input("Коментар: ").strip()
+# if comment:
+#     print("Дякуємо за відгук!")
+# else:
+#     print("Коментар не може бути порожнім")
+
+# print(bool(0))
+# print(bool("False"))
+# print(bool(""))
+# print(bool(3.5))
+
+# word = "ґанок"
+# if "ґ" in word:
+#     print("Є ґ")
+# else:
+#     print("Немає ґ")
+
+# password = input("Пароль: ")
+# if "!" in password or "?" in password:
+#     print("Є спецсимвол")
+# else:
+#     print("Додай ! або ?")
+
+# fruit = "слива"
+# if fruit == "яблуко" or fruit == "груша":
+#     print("Знаю цей фрукт")
+# else:
+#     print("Не знаю такого фрукта")
+
+letter = input("Літера: ")
+if len(letter) != 1 or not letter.isalpha():
+    print("Потрібна одна літера")
+elif letter.lower() in "аеиіоуяюєї":
+    print(letter, "— голосна")
 else:
-    print("Не можна")
+    print(letter, "— приголосна")
